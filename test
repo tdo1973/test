@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Učitel – AI nástroj pro moderní výuku</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    section {
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      margin-bottom: 30px;
+    }
+    section h2 {
+      color: #003366;
+      margin-top: 0;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+    .cta-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background-color: #007acc;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+    .cta-button:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Smart Učitel</h1>
+    <p>AI nástroj pro snadnou tvorbu výuky, připravený pro české školy</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>🎯 Co umí Smart Učitel</h2>
+      <ul>
+        <li>✅ Vygeneruje výukové přípravy podle RVP</li>
+        <li>✅ Umí pracovat s obsahem certifikovaných učebnic</li>
+        <li>✅ Navrhne aktivity, otázky a pracovní listy pro konkrétní ročník a téma</li>
+        <li>✅ Ušetří čas a zlepší kvalitu výuky</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🧠 Kritické myšlení do každé hodiny</h2>
+      <p>Využijte naše přednastavené tréninky, které vedou žáky k
